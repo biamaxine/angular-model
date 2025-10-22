@@ -1,0 +1,8 @@
+module.exports = {
+  singleQuote: true,
+  semi: true,
+  printWidth: 80,
+  arrowParens: 'avoid',
+  trailingComma: 'all',
+  bracketSpacing: true,
+};
